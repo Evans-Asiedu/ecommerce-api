@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: ecommerce-api
+  datasource:
+    url: jdbc:mysql://localhost:3307/ecommerce-api?createDatabaseIfNotExist=true
+    username: root
+    password: admin_root@PASS
+  jpa:
+    show-sql: true
