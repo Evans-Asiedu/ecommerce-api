@@ -37,6 +37,19 @@
 			<scope>annotationProcessor</scope>
 		</dependency>
 
+		<!-- map struck -->
+		<dependency>
+			<artifactId>mapstruct-processor</artifactId>
+			<groupId>org.mapstruct</groupId>
+			<version>1.6.1</version>
+		</dependency>
+		<dependency>
+			<artifactId>mapstruct</artifactId>
+			<groupId>org.mapstruct</groupId>
+			<version>1.6.2</version>
+		</dependency>
+
+
 		<!-- Thymeleaf -->
 		<dependency>
 			<artifactId>spring-boot-starter-thymeleaf</artifactId>
