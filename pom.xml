@@ -37,6 +37,12 @@
 			<scope>annotationProcessor</scope>
 		</dependency>
 
+		<!-- Thymeleaf -->
+		<dependency>
+			<artifactId>spring-boot-starter-thymeleaf</artifactId>
+			<groupId>org.springframework.boot</groupId>
+		</dependency>
+
 		<!-- flyway -->
 		<dependency>
 			<groupId>org.flywaydb</groupId>
