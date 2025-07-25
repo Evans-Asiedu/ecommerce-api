@@ -1,5 +1,6 @@
 package com.example.ecommerce_api.controllers;
 
+import com.example.ecommerce_api.dtos.RegisterUserRequest;
 import com.example.ecommerce_api.dtos.UserDto;
 import com.example.ecommerce_api.entities.User;
 import com.example.ecommerce_api.mappers.UserMapper;
@@ -9,6 +10,7 @@ import lombok.Setter;
 import org.springframework.data.domain.Sort;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.web.util.UriComponentsBuilder;
 
 import java.util.Set;
 
@@ -44,7 +46,17 @@ public class UserController {
     }
 
     @PostMapping
-    public UserDto createUser(@RequestBody UserDto data){
-        return data;
+    public ResponseEntity<UserDto> createUser(
+            @RequestBody RegisterUserRequest request,
+            UriComponentsBuilder uriBuilder
+            ){
+        var user = userMapper.toEntity(request);
+        userRepository.save(user);
+
+        var userDto = userMapper.toDto(user);
+        var uri = uriBuilder.path("/users/{id}")
+                .buildAndExpand(userDto.getId()).toUri();
+
+        return ResponseEntity.created(uri).body(userDto);
     }
 }
