@@ -2,16 +2,12 @@ package com.example.ecommerce_api.controllers;
 
 import com.example.ecommerce_api.dtos.ChangePasswordRequest;
 import com.example.ecommerce_api.dtos.RegisterUserRequest;
-import com.example.ecommerce_api.dtos.UpdateUserRequest;
 import com.example.ecommerce_api.dtos.UserDto;
-import com.example.ecommerce_api.entities.User;
 import com.example.ecommerce_api.mappers.UserMapper;
 import com.example.ecommerce_api.repositories.UserRepository;
 import lombok.AllArgsConstructor;
-import lombok.Setter;
 import org.springframework.data.domain.Sort;
 import org.springframework.http.HttpStatus;
-import org.springframework.http.HttpStatusCode;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.util.UriComponentsBuilder;
@@ -67,7 +63,7 @@ public class UserController {
     @PutMapping("/{id}")
     public ResponseEntity<UserDto> updateUser(
             @PathVariable(name = "id") Long id,
-            @RequestBody UpdateUserRequest request
+            @RequestBody ChangePasswordRequest request
             ){
 
         var user = userRepository.findById(id).orElse(null);

@@ -1,7 +1,7 @@
 package com.example.ecommerce_api.mappers;
 
+import com.example.ecommerce_api.dtos.ChangePasswordRequest;
 import com.example.ecommerce_api.dtos.RegisterUserRequest;
-import com.example.ecommerce_api.dtos.UpdateUserRequest;
 import com.example.ecommerce_api.dtos.UserDto;
 import com.example.ecommerce_api.entities.User;
 import org.mapstruct.Mapper;
@@ -11,5 +11,5 @@ import org.mapstruct.MappingTarget;
 public interface UserMapper {
     UserDto toDto(User user);
     User toEntity(RegisterUserRequest request);
-    void update(UpdateUserRequest request, @MappingTarget User user);
+    void update(ChangePasswordRequest request, @MappingTarget User user);
 }
