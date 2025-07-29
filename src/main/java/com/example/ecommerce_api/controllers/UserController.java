@@ -5,6 +5,7 @@ import com.example.ecommerce_api.dtos.RegisterUserRequest;
 import com.example.ecommerce_api.dtos.UserDto;
 import com.example.ecommerce_api.mappers.UserMapper;
 import com.example.ecommerce_api.repositories.UserRepository;
+import jakarta.validation.Valid;
 import lombok.AllArgsConstructor;
 import org.springframework.data.domain.Sort;
 import org.springframework.http.HttpStatus;
@@ -47,7 +48,7 @@ public class UserController {
 
     @PostMapping
     public ResponseEntity<UserDto> createUser(
-            @RequestBody RegisterUserRequest request,
+            @Valid @RequestBody RegisterUserRequest request,
             UriComponentsBuilder uriBuilder
             ){
         var user = userMapper.toEntity(request);
