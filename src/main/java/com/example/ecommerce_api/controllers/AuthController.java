@@ -58,6 +58,21 @@ public class AuthController {
         return ResponseEntity.ok(new JwtResponse(accessToken));
     }
 
+    @PostMapping("/refresh")
+    public ResponseEntity<JwtResponse> refresh(
+            @CookieValue(value = "refreshToken") String refreshToken
+    ){
+        if(!jwtService.validateToken(refreshToken)){
+            return ResponseEntity.status(HttpStatus.UNAUTHORIZED).build();
+        }
+
+        var userId =  jwtService.getUserIdFromToken(refreshToken);
+        var user = userRepository.findById(userId).orElseThrow();
+        var accessToken = jwtService.generateAccessToken(user);
+
+        return ResponseEntity.ok(new JwtResponse(accessToken));
+    }
+
     @GetMapping("/me")
     public ResponseEntity<UserDto> me(){
         var authentication = SecurityContextHolder.getContext().getAuthentication();
@@ -73,12 +88,12 @@ public class AuthController {
         return ResponseEntity.ok(userDto);
     }
 
-    @PostMapping("/validate")
-    public boolean validate(@RequestHeader("Authorization") String authHeader){
-        var token = authHeader.replace("Bearer ", "");
-
-        return jwtService.validateToken(token);
-    }
+//    @PostMapping("/validate")
+//    public boolean validate(@RequestHeader("Authorization") String authHeader){
+//        var token = authHeader.replace("Bearer ", "");
+//
+//        return jwtService.validateToken(token);
+//    }
 
 
     @ExceptionHandler(BadCredentialsException.class)
