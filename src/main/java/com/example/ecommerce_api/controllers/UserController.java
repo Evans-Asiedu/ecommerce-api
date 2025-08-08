@@ -3,6 +3,7 @@ package com.example.ecommerce_api.controllers;
 import com.example.ecommerce_api.dtos.ChangePasswordRequest;
 import com.example.ecommerce_api.dtos.RegisterUserRequest;
 import com.example.ecommerce_api.dtos.UserDto;
+import com.example.ecommerce_api.entities.Role;
 import com.example.ecommerce_api.mappers.UserMapper;
 import com.example.ecommerce_api.repositories.UserRepository;
 import jakarta.validation.Valid;
@@ -64,6 +65,7 @@ public class UserController {
 
         var user = userMapper.toEntity(request);
         user.setPassword(passwordEncoder.encode(user.getPassword()));
+        user.setRole(Role.USER);
         userRepository.save(user);
 
         var userDto = userMapper.toDto(user);
