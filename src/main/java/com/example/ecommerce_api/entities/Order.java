@@ -1,8 +1,5 @@
 package com.example.ecommerce_api.entities;
 
-import jakarta.persistence.Column;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
@@ -36,5 +33,6 @@ public class Order {
     @Column(name = "total_price")
     private BigDecimal totalPrice;
 
+    @OneToMany(mappedBy = "order", cascade = CascadeType.PERSIST)
     private Set<OrderItem> items = new LinkedHashSet<>();
 }
