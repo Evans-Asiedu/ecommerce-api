@@ -2,6 +2,7 @@ package com.example.ecommerce_api.controllers;
 
 import com.example.ecommerce_api.dtos.CheckoutRequest;
 import com.example.ecommerce_api.dtos.CheckoutResponse;
+import com.example.ecommerce_api.dtos.ErrorDto;
 import com.example.ecommerce_api.entities.Order;
 import com.example.ecommerce_api.entities.OrderItem;
 import com.example.ecommerce_api.entities.OrderStatus;
@@ -38,30 +39,18 @@ public class CheckoutController {
        var cart = cartRepository.getCartWithItems(request.getCartId()).orElse(null);
        if(cart == null){
            return ResponseEntity.badRequest().body(
-                   Map.of("error", "Cart not found")
+                   new ErrorDto("Cart not found")
            );
        }
 
        if(cart.getItems().isEmpty()){
            return ResponseEntity.badRequest().body(
-                   Map.of("error", "Cart is empty")
+                   new ErrorDto("Cart is empty")
            );
        }
 
-       var order = new Order();
-       order.setTotalPrice(cart.getTotalPrice());
-       order.setStatus(OrderStatus.PENDING);
-       order.setCustomer(authService.getCurrentUser());
+       var order = Order.fromCart(cart, authService.getCurrentUser());
 
-       cart.getItems().forEach(item -> {
-           var orderItem = new OrderItem();
-           orderItem.setOrder(order);
-           orderItem.setProduct(item.getProduct());
-           orderItem.setQuantity(item.getQuantity());
-           orderItem.setTotalPrice(item.getTotalPrice());
-           orderItem.setUnitPrice(item.getProduct().getPrice());
-           order.getItems().add(orderItem);
-          });
 
         orderRepository.save(order);
 
