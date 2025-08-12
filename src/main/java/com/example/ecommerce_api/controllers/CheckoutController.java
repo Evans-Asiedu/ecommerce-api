@@ -3,11 +3,14 @@ package com.example.ecommerce_api.controllers;
 import com.example.ecommerce_api.dtos.CheckoutRequest;
 import com.example.ecommerce_api.dtos.CheckoutResponse;
 import com.example.ecommerce_api.dtos.ErrorDto;
+import com.example.ecommerce_api.entities.OrderStatus;
 import com.example.ecommerce_api.exceptions.CartEmptyException;
 import com.example.ecommerce_api.exceptions.CartNotFoundException;
 import com.example.ecommerce_api.exceptions.PaymentException;
+import com.example.ecommerce_api.repositories.OrderRepository;
 import com.example.ecommerce_api.services.CheckoutService;
 import com.stripe.exception.SignatureVerificationException;
+import com.stripe.model.PaymentIntent;
 import com.stripe.net.Webhook;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
@@ -24,6 +27,7 @@ public class CheckoutController {
 
     @Value("${stripe.webhookSecretKey}")
     private String webhookSecretKey;
+    private final OrderRepository orderRepository;
 
 
     @PostMapping
@@ -45,6 +49,13 @@ public class CheckoutController {
             switch (event.getType()){
                 case "payment_intent.succeeded" -> {
                     // Update order status (PAID)
+                    var paymentIntent = (PaymentIntent) stripeObject;
+                    if(paymentIntent != null){
+                        var orderId = paymentIntent.getMetadata().get("order_id");
+                        var order = orderRepository.findById(Long.valueOf(orderId)).orElseThrow();
+                        order.setStatus(OrderStatus.PAID);
+                        orderRepository.save(order);
+                    }
                 }
                 case "payment_intent.failed" -> {
                     // Update order status (FAILED)
