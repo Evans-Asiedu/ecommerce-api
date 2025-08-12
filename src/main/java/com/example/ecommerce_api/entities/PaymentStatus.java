@@ -1,6 +1,6 @@
 package com.example.ecommerce_api.entities;
 
-public enum OrderStatus {
+public enum PaymentStatus {
     PENDING,
     PAID,
     FAILED,
