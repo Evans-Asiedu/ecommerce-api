@@ -1,6 +1,5 @@
-package com.example.ecommerce_api.filters;
+package com.example.ecommerce_api.auth;
 
-import com.example.ecommerce_api.services.JwtService;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;

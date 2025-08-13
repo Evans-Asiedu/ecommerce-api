@@ -1,8 +1,7 @@
-package com.example.ecommerce_api.config;
+package com.example.ecommerce_api.auth;
 
 
 import com.example.ecommerce_api.users.Role;
-import com.example.ecommerce_api.filters.JwtAuthenticationFilter;
 import lombok.AllArgsConstructor;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

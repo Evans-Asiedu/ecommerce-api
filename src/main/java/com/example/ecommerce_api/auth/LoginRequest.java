@@ -1,4 +1,4 @@
-package com.example.ecommerce_api.dtos;
+package com.example.ecommerce_api.auth;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;

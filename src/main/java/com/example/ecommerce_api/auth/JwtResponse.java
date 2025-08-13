@@ -1,4 +1,4 @@
-package com.example.ecommerce_api.dtos;
+package com.example.ecommerce_api.auth;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

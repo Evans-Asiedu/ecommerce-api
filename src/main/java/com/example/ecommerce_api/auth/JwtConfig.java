@@ -1,4 +1,4 @@
-package com.example.ecommerce_api.config;
+package com.example.ecommerce_api.auth;
 
 import io.jsonwebtoken.security.Keys;
 import lombok.Data;

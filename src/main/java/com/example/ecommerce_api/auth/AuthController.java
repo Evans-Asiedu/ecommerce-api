@@ -1,13 +1,9 @@
-package com.example.ecommerce_api.controllers;
+package com.example.ecommerce_api.auth;
 
 
-import com.example.ecommerce_api.config.JwtConfig;
-import com.example.ecommerce_api.dtos.JwtResponse;
-import com.example.ecommerce_api.dtos.LoginRequest;
 import com.example.ecommerce_api.users.UserDto;
 import com.example.ecommerce_api.users.UserMapper;
 import com.example.ecommerce_api.users.UserRepository;
-import com.example.ecommerce_api.services.JwtService;
 import jakarta.servlet.http.Cookie;
 import jakarta.servlet.http.HttpServletResponse;
 import jakarta.validation.Valid;
