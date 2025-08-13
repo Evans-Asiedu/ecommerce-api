@@ -1,4 +1,4 @@
-package com.example.ecommerce_api.dtos;
+package com.example.ecommerce_api.payments;
 
 import jakarta.validation.constraints.NotNull;
 import lombok.Data;

@@ -1,9 +1,8 @@
-package com.example.ecommerce_api.services;
+package com.example.ecommerce_api.payments;
 
 import com.example.ecommerce_api.entities.Order;
 import com.example.ecommerce_api.entities.OrderItem;
 import com.example.ecommerce_api.entities.PaymentStatus;
-import com.example.ecommerce_api.exceptions.PaymentException;
 import com.stripe.exception.SignatureVerificationException;
 import com.stripe.exception.StripeException;
 import com.stripe.model.Event;

@@ -1,4 +1,4 @@
-package com.example.ecommerce_api.services;
+package com.example.ecommerce_api.payments;
 
 import com.example.ecommerce_api.entities.Order;
 

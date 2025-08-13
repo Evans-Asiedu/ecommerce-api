@@ -1,4 +1,4 @@
-package com.example.ecommerce_api.exceptions;
+package com.example.ecommerce_api.payments;
 
 import lombok.NoArgsConstructor;
 

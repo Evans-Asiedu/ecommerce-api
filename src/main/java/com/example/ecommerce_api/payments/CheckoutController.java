@@ -1,14 +1,9 @@
-package com.example.ecommerce_api.controllers;
+package com.example.ecommerce_api.payments;
 
-import com.example.ecommerce_api.dtos.CheckoutRequest;
-import com.example.ecommerce_api.dtos.CheckoutResponse;
 import com.example.ecommerce_api.dtos.ErrorDto;
 import com.example.ecommerce_api.exceptions.CartEmptyException;
 import com.example.ecommerce_api.exceptions.CartNotFoundException;
-import com.example.ecommerce_api.exceptions.PaymentException;
 import com.example.ecommerce_api.repositories.OrderRepository;
-import com.example.ecommerce_api.services.CheckoutService;
-import com.example.ecommerce_api.services.WebhookRequest;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Value;

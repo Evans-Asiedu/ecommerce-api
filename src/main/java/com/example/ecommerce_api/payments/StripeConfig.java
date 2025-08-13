@@ -1,4 +1,4 @@
-package com.example.ecommerce_api.config;
+package com.example.ecommerce_api.payments;
 
 import com.stripe.Stripe;
 import jakarta.annotation.PostConstruct;
