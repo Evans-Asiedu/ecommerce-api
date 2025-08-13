@@ -1,6 +1,6 @@
 package com.example.ecommerce_api.payments;
 
-import com.example.ecommerce_api.entities.Order;
+import com.example.ecommerce_api.orders.Order;
 
 import java.util.Optional;
 

@@ -1,10 +1,10 @@
 package com.example.ecommerce_api.payments;
 
-import com.example.ecommerce_api.entities.Order;
+import com.example.ecommerce_api.orders.Order;
 import com.example.ecommerce_api.carts.CartEmptyException;
 import com.example.ecommerce_api.carts.CartNotFoundException;
 import com.example.ecommerce_api.carts.CartRepository;
-import com.example.ecommerce_api.repositories.OrderRepository;
+import com.example.ecommerce_api.orders.OrderRepository;
 import com.example.ecommerce_api.auth.AuthService;
 import com.example.ecommerce_api.carts.CartService;
 import lombok.RequiredArgsConstructor;

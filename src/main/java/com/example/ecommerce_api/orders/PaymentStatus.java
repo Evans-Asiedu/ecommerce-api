@@ -1,4 +1,4 @@
-package com.example.ecommerce_api.entities;
+package com.example.ecommerce_api.orders;
 
 public enum PaymentStatus {
     PENDING,

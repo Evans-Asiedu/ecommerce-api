@@ -1,4 +1,4 @@
-package com.example.ecommerce_api.exceptions;
+package com.example.ecommerce_api.orders;
 
 public class OrderNotFoundException extends RuntimeException{
     public OrderNotFoundException(){

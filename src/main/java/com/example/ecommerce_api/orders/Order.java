@@ -1,4 +1,4 @@
-package com.example.ecommerce_api.entities;
+package com.example.ecommerce_api.orders;
 
 import com.example.ecommerce_api.carts.Cart;
 import com.example.ecommerce_api.users.User;

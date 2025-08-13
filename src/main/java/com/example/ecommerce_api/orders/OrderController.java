@@ -1,10 +1,7 @@
-package com.example.ecommerce_api.controllers;
+package com.example.ecommerce_api.orders;
 
 
 import com.example.ecommerce_api.dtos.ErrorDto;
-import com.example.ecommerce_api.dtos.OrderDto;
-import com.example.ecommerce_api.exceptions.OrderNotFoundException;
-import com.example.ecommerce_api.services.OrderService;
 import lombok.AllArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

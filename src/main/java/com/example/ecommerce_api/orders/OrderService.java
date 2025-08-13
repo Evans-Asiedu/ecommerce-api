@@ -1,10 +1,6 @@
-package com.example.ecommerce_api.services;
+package com.example.ecommerce_api.orders;
 
 import com.example.ecommerce_api.auth.AuthService;
-import com.example.ecommerce_api.dtos.OrderDto;
-import com.example.ecommerce_api.exceptions.OrderNotFoundException;
-import com.example.ecommerce_api.mappers.OrderMapper;
-import com.example.ecommerce_api.repositories.OrderRepository;
 import lombok.AllArgsConstructor;
 import org.springframework.security.access.AccessDeniedException;
 import org.springframework.stereotype.Service;
