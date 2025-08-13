@@ -1,6 +1,5 @@
-package com.example.ecommerce_api.controllers;
+package com.example.ecommerce_api.common;
 
-import com.example.ecommerce_api.dtos.ErrorDto;
 import org.springframework.http.ResponseEntity;
 import org.springframework.http.converter.HttpMessageNotReadableException;
 import org.springframework.web.bind.MethodArgumentNotValidException;

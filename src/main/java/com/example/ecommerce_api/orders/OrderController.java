@@ -1,7 +1,7 @@
 package com.example.ecommerce_api.orders;
 
 
-import com.example.ecommerce_api.dtos.ErrorDto;
+import com.example.ecommerce_api.common.ErrorDto;
 import lombok.AllArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

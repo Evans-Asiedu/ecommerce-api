@@ -1,4 +1,4 @@
-package com.example.ecommerce_api.controllers;
+package com.example.ecommerce_api.admin;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;

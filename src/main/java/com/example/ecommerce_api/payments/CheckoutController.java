@@ -1,6 +1,6 @@
 package com.example.ecommerce_api.payments;
 
-import com.example.ecommerce_api.dtos.ErrorDto;
+import com.example.ecommerce_api.common.ErrorDto;
 import com.example.ecommerce_api.carts.CartEmptyException;
 import com.example.ecommerce_api.carts.CartNotFoundException;
 import com.example.ecommerce_api.orders.OrderRepository;
