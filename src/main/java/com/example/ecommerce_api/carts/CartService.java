@@ -1,12 +1,6 @@
-package com.example.ecommerce_api.services;
+package com.example.ecommerce_api.carts;
 
-import com.example.ecommerce_api.dtos.CartDto;
-import com.example.ecommerce_api.dtos.CartItemDto;
-import com.example.ecommerce_api.entities.Cart;
-import com.example.ecommerce_api.exceptions.CartNotFoundException;
 import com.example.ecommerce_api.products.ProductNotFoundException;
-import com.example.ecommerce_api.mappers.CartMapper;
-import com.example.ecommerce_api.repositories.CartRepository;
 import com.example.ecommerce_api.products.ProductRepository;
 
 import org.springframework.stereotype.Service;

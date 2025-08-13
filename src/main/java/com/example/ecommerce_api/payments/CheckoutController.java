@@ -1,8 +1,8 @@
 package com.example.ecommerce_api.payments;
 
 import com.example.ecommerce_api.dtos.ErrorDto;
-import com.example.ecommerce_api.exceptions.CartEmptyException;
-import com.example.ecommerce_api.exceptions.CartNotFoundException;
+import com.example.ecommerce_api.carts.CartEmptyException;
+import com.example.ecommerce_api.carts.CartNotFoundException;
 import com.example.ecommerce_api.repositories.OrderRepository;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;

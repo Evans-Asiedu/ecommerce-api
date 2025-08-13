@@ -1,6 +1,5 @@
-package com.example.ecommerce_api.dtos;
+package com.example.ecommerce_api.carts;
 
-import com.example.ecommerce_api.entities.CartItem;
 import lombok.Data;
 
 import java.math.BigDecimal;

@@ -1,12 +1,12 @@
 package com.example.ecommerce_api.payments;
 
 import com.example.ecommerce_api.entities.Order;
-import com.example.ecommerce_api.exceptions.CartEmptyException;
-import com.example.ecommerce_api.exceptions.CartNotFoundException;
-import com.example.ecommerce_api.repositories.CartRepository;
+import com.example.ecommerce_api.carts.CartEmptyException;
+import com.example.ecommerce_api.carts.CartNotFoundException;
+import com.example.ecommerce_api.carts.CartRepository;
 import com.example.ecommerce_api.repositories.OrderRepository;
 import com.example.ecommerce_api.auth.AuthService;
-import com.example.ecommerce_api.services.CartService;
+import com.example.ecommerce_api.carts.CartService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;

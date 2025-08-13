@@ -1,5 +1,6 @@
 package com.example.ecommerce_api.entities;
 
+import com.example.ecommerce_api.carts.Cart;
 import com.example.ecommerce_api.users.User;
 import jakarta.persistence.*;
 import lombok.Getter;

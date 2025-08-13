@@ -1,9 +1,5 @@
-package com.example.ecommerce_api.mappers;
+package com.example.ecommerce_api.carts;
 
-import com.example.ecommerce_api.dtos.CartDto;
-import com.example.ecommerce_api.dtos.CartItemDto;
-import com.example.ecommerce_api.entities.Cart;
-import com.example.ecommerce_api.entities.CartItem;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
 

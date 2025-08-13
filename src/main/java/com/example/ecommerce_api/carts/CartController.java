@@ -1,12 +1,6 @@
-package com.example.ecommerce_api.controllers;
+package com.example.ecommerce_api.carts;
 
-import com.example.ecommerce_api.dtos.AddItemToCartRequest;
-import com.example.ecommerce_api.dtos.CartDto;
-import com.example.ecommerce_api.dtos.CartItemDto;
-import com.example.ecommerce_api.dtos.UpdateCartItemRequest;
-import com.example.ecommerce_api.exceptions.CartNotFoundException;
 import com.example.ecommerce_api.products.ProductNotFoundException;
-import com.example.ecommerce_api.services.CartService;
 
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.Parameter;

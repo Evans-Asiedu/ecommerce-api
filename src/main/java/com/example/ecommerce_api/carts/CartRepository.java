@@ -1,6 +1,5 @@
-package com.example.ecommerce_api.repositories;
+package com.example.ecommerce_api.carts;
 
-import com.example.ecommerce_api.entities.Cart;
 import org.springframework.data.jpa.repository.EntityGraph;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
