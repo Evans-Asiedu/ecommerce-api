@@ -1,6 +1,6 @@
 package com.example.ecommerce_api.services;
 
-import com.example.ecommerce_api.entities.Role;
+import com.example.ecommerce_api.users.Role;
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;
 

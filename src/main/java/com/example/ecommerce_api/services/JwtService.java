@@ -1,7 +1,7 @@
 package com.example.ecommerce_api.services;
 
 import com.example.ecommerce_api.config.JwtConfig;
-import com.example.ecommerce_api.entities.User;
+import com.example.ecommerce_api.users.User;
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.JwtException;
 import io.jsonwebtoken.Jwts;

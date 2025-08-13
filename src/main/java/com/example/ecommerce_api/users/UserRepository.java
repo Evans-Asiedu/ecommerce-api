@@ -1,10 +1,6 @@
-package com.example.ecommerce_api.repositories;
+package com.example.ecommerce_api.users;
 
-import com.example.ecommerce_api.entities.User;
-import jakarta.validation.constraints.Email;
-import jakarta.validation.constraints.NotBlank;
 import org.springframework.data.jpa.repository.JpaRepository;
-import org.springframework.data.repository.CrudRepository;
 
 import java.util.Optional;
 

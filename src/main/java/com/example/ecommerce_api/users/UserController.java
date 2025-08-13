@@ -1,22 +1,14 @@
-package com.example.ecommerce_api.controllers;
+package com.example.ecommerce_api.users;
 
-import com.example.ecommerce_api.dtos.ChangePasswordRequest;
-import com.example.ecommerce_api.dtos.RegisterUserRequest;
-import com.example.ecommerce_api.dtos.UserDto;
-import com.example.ecommerce_api.entities.Role;
-import com.example.ecommerce_api.mappers.UserMapper;
-import com.example.ecommerce_api.repositories.UserRepository;
 import jakarta.validation.Valid;
 import lombok.AllArgsConstructor;
 import org.springframework.data.domain.Sort;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.crypto.password.PasswordEncoder;
-import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.util.UriComponentsBuilder;
 
-import java.util.HashMap;
 import java.util.Map;
 import java.util.Set;
 

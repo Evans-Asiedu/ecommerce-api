@@ -1,9 +1,5 @@
-package com.example.ecommerce_api.mappers;
+package com.example.ecommerce_api.users;
 
-import com.example.ecommerce_api.dtos.ChangePasswordRequest;
-import com.example.ecommerce_api.dtos.RegisterUserRequest;
-import com.example.ecommerce_api.dtos.UserDto;
-import com.example.ecommerce_api.entities.User;
 import org.mapstruct.Mapper;
 import org.mapstruct.MappingTarget;
 

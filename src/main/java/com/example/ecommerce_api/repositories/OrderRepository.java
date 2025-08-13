@@ -1,7 +1,7 @@
 package com.example.ecommerce_api.repositories;
 
 import com.example.ecommerce_api.entities.Order;
-import com.example.ecommerce_api.entities.User;
+import com.example.ecommerce_api.users.User;
 import org.springframework.data.jpa.repository.EntityGraph;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;

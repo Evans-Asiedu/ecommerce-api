@@ -1,8 +1,8 @@
 package com.example.ecommerce_api.services;
 
 
-import com.example.ecommerce_api.entities.User;
-import com.example.ecommerce_api.repositories.UserRepository;
+import com.example.ecommerce_api.users.User;
+import com.example.ecommerce_api.users.UserRepository;
 import lombok.AllArgsConstructor;
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.stereotype.Service;

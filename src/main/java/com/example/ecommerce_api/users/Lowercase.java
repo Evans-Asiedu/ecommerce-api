@@ -1,4 +1,4 @@
-package com.example.ecommerce_api.validation;
+package com.example.ecommerce_api.users;
 
 import jakarta.validation.Constraint;
 import jakarta.validation.Payload;

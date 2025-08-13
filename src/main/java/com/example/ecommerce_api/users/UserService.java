@@ -1,6 +1,5 @@
-package com.example.ecommerce_api.services;
+package com.example.ecommerce_api.users;
 
-import com.example.ecommerce_api.repositories.UserRepository;
 import lombok.AllArgsConstructor;
 import org.springframework.security.core.userdetails.User;
 import org.springframework.security.core.userdetails.UserDetails;

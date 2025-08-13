@@ -1,6 +1,5 @@
-package com.example.ecommerce_api.dtos;
+package com.example.ecommerce_api.users;
 
-import com.example.ecommerce_api.validation.Lowercase;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
