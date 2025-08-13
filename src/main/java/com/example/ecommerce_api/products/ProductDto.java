@@ -1,9 +1,7 @@
-package com.example.ecommerce_api.dtos;
+package com.example.ecommerce_api.products;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
-import lombok.Generated;
-import lombok.Getter;
 
 import java.math.BigDecimal;
 

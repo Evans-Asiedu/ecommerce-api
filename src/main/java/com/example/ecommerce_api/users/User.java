@@ -1,6 +1,6 @@
 package com.example.ecommerce_api.users;
 
-import com.example.ecommerce_api.entities.Product;
+import com.example.ecommerce_api.products.Product;
 import jakarta.persistence.*;
 import lombok.*;
 

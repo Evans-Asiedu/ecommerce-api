@@ -1,12 +1,6 @@
-package com.example.ecommerce_api.controllers;
+package com.example.ecommerce_api.products;
 
-import com.example.ecommerce_api.dtos.ProductDto;
-import com.example.ecommerce_api.entities.Product;
-import com.example.ecommerce_api.mappers.ProductMapper;
-import com.example.ecommerce_api.repositories.CategoryRepository;
-import com.example.ecommerce_api.repositories.ProductRepository;
 import lombok.AllArgsConstructor;
-import org.springframework.data.domain.Sort;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.util.UriComponentsBuilder;

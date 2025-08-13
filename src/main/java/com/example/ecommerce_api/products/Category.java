@@ -1,4 +1,4 @@
-package com.example.ecommerce_api.entities;
+package com.example.ecommerce_api.products;
 
 import jakarta.persistence.*;
 import lombok.Getter;

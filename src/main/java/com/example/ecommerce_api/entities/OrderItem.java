@@ -1,5 +1,6 @@
 package com.example.ecommerce_api.entities;
 
+import com.example.ecommerce_api.products.Product;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;

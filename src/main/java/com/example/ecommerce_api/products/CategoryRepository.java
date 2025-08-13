@@ -1,6 +1,5 @@
-package com.example.ecommerce_api.repositories;
+package com.example.ecommerce_api.products;
 
-import com.example.ecommerce_api.entities.Category;
 import org.springframework.data.repository.CrudRepository;
 
 public interface CategoryRepository extends CrudRepository<Category, Byte> {
