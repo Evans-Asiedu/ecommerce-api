@@ -45,7 +45,7 @@ public class UserController {
     @PutMapping("/{id}")
     public UserDto updateUser(
             @PathVariable(name = "id") Long id,
-            @RequestBody ChangePasswordRequest request
+            @RequestBody UpdateUserRequest request
             ){
         return userService.updateUser(id, request);
     }
@@ -58,7 +58,7 @@ public class UserController {
     }
 
     @PostMapping("/{id}/change-password")
-    public ResponseEntity<Void> changePassword(
+    public void changePassword(
             @PathVariable Long id,
             @RequestBody ChangePasswordRequest request){
         userService.changePassword(id, request);
